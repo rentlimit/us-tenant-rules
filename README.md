@@ -26,10 +26,10 @@ Maintained by [RentLimit](https://rentlimit.com/) and used on [rentlimit.com/sec
 | `rent_increase_notice_days` | Minimum written notice before a rent increase on a month-to-month tenancy, in days (empty = rule is not a fixed day count, see text) |
 | `rent_increase_notice` | Rent increase notice rule, short |
 | `rent_increase_notice_citation` | Statute |
-| `statewide_cap_now` | Statewide cap on annual rent increases in force on 2026-12-03 (empty = no statewide cap) |
+| `statewide_cap_now` | Statewide cap on annual rent increases in force on 2026-12-27 (empty = no statewide cap) |
 | `vacate_tenant_days` | Notice a tenant must give to end a month-to-month tenancy, in days (empty = see text or no statute) |
 | `vacate_citation` | Statute |
-| `deposit_return_days` | Days the landlord has to return the security deposit or itemize deductions (empty = no fixed day count) |
+| `deposit_return_days` | Days the landlord has to return the security deposit or itemize deductions (empty = no fixed day count; in Colorado and Idaho the lease may allow more, see deposit_return_rule) |
 | `deposit_return_rule` | Deposit return rule, plain English |
 | `deposit_penalty` | What the tenant can recover if the landlord fails |
 | `deposit_cap` | Statutory cap on the deposit amount |
